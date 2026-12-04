@@ -2021,3 +2021,8 @@ textarea.form-input::-webkit-resizer { display: none; }
 .gen-amber  { background: radial-gradient(circle at 25% 20%, hsl(38, 80%, 45%), hsl(30, 30%, 12%) 70%); }
 .gen-blue   { background: radial-gradient(circle at 25% 20%, hsl(212, 70%, 45%), hsl(220, 35%, 13%) 70%); }
 .gen-green  { background: radial-gradient(circle at 25% 20%, hsl(145, 50%, 35%), hsl(150, 30%, 11%) 70%); }
+
+/* links inside "Beyond the code" cards */
+.service-item-title a { color: inherit; }
+.service-item-title a:hover { color: var(--orange-yellow-crayola); }
+.project-category .inline-link { cursor: pointer; }

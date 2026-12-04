@@ -86,6 +86,16 @@
 
           <li class="contact-item">
             <div class="icon-box">
+              <ion-icon name="globe-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title">Website</p>
+              <a href="https://ivyonearth.xyz/" class="contact-link" target="_blank" rel="noopener">ivyonearth.xyz</a>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
               <ion-icon name="location-outline"></ion-icon>
             </div>
             <div class="contact-info">
@@ -168,6 +178,21 @@
             and done research at <strong>Columbia University Irving Medical Center</strong>.
           </p>
 
+          <p>
+            I just like solving problems. Give me a messy question, whether it is a slow service, a noisy dataset or a model that
+            won't generalize, and I'll keep at it until it works. Most recently I led the machine-learning side of
+            <a class="inline-link" href="https://ivyonearth.xyz/RescueNYC/" target="_blank" rel="noopener">RescueNYC ↗</a>
+            at the IBM Z Datathon 2026, an early-warning model for NYC ambulance dispatch delays.
+          </p>
+
+          <p>
+            Away from the keyboard I'm usually eating my way around New York, logged on my
+            <a class="inline-link" href="https://ivyonearth.xyz/nyc/" target="_blank" rel="noopener">NYC food map ↗</a>,
+            or taking way too many photos, which I edit with my own little
+            <a class="inline-link" href="https://ivyonearth.xyz/film/" target="_blank" rel="noopener">Film Log ↗</a> tool.
+            Have a look at the <strong>Portfolio</strong> tab for things I've built, and feel free to say hi!
+          </p>
+
           <div class="availability">
             <span class="pill pill--primary">Open to Full-time Roles</span>
             <span class="pill">Backend / SWE</span>
@@ -229,6 +254,45 @@
                 <h4 class="h4 service-item-title">Data Engineering &amp; Analytics</h4>
                 <p class="service-item-text">
                   Spark, Hive and Airflow pipelines, warehouse modeling, BigQuery, and A/B testing for business decisions.
+                </p>
+              </div>
+            </li>
+
+          </ul>
+
+        </section>
+
+
+        <section class="service">
+
+          <h3 class="h3 service-title">Beyond the code</h3>
+
+          <ul class="service-list">
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <ion-icon name="restaurant-outline"></ion-icon>
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">
+                  <a href="https://ivyonearth.xyz/nyc/" target="_blank" rel="noopener">NYC Log ↗</a>
+                </h4>
+                <p class="service-item-text">
+                  A photo map of the cafes, desserts, ice cream and restaurants I've tried around New York.
+                </p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <ion-icon name="camera-outline"></ion-icon>
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">
+                  <a href="https://ivyonearth.xyz/film/" target="_blank" rel="noopener">Film Log ↗</a>
+                </h4>
+                <p class="service-item-text">
+                  My browser tool for film-style color and frames, batch-editing photos locally before they go on Instagram.
                 </p>
               </div>
             </li>
@@ -300,7 +364,7 @@
             <li class="timeline-item">
               <h4 class="h4 timeline-item-title">Quantitative Systems Engineer Intern — RAYS Capital Partners</h4>
               <span>Dec 2025 — May 2026 · Hong Kong · Remote</span>
-              <p class="timeline-text">AI-driven multi-agent stock research platform: news sentiment forecasting, market dashboards and alternative data. <a class="inline-link" href="http://178.156.166.167/overall" target="_blank" rel="noopener">Terminal ↗</a> <a class="inline-link" href="http://91.98.37.33/dashboard/" target="_blank" rel="noopener">Indices ↗</a> <a class="inline-link" href="http://91.98.37.33/etf/" target="_blank" rel="noopener">ETFs ↗</a> <a class="inline-link" href="http://91.98.37.33/sentiment/" target="_blank" rel="noopener">Sentiment ↗</a></p>
+              <p class="timeline-text">AI-driven multi-agent stock research platform: news sentiment forecasting, market dashboards and alternative data. <a class="inline-link" href="https://research.ivyonearth.xyz/overall" target="_blank" rel="noopener">Terminal ↗</a> <a class="inline-link" href="https://trade.ivyonearth.xyz/dashboard/" target="_blank" rel="noopener">Indices ↗</a> <a class="inline-link" href="https://trade.ivyonearth.xyz/etf/" target="_blank" rel="noopener">ETFs ↗</a> <a class="inline-link" href="https://trade.ivyonearth.xyz/sentiment/" target="_blank" rel="noopener">Sentiment ↗</a></p>
             </li>
 
             <li class="timeline-item">
@@ -450,6 +514,7 @@
             <li class="filter-item"><button data-filter-btn>Quant</button></li>
             <li class="filter-item"><button data-filter-btn>Data Engineering</button></li>
             <li class="filter-item"><button data-filter-btn>Machine Learning</button></li>
+            <li class="filter-item"><button data-filter-btn>Side Projects</button></li>
           </ul>
 
           <div class="filter-select-box">
@@ -466,10 +531,24 @@
               <li class="select-item"><button data-select-item>Quant</button></li>
               <li class="select-item"><button data-select-item>Data Engineering</button></li>
               <li class="select-item"><button data-select-item>Machine Learning</button></li>
+            <li class="select-item"><button data-select-item>Side Projects</button></li>
             </ul>
           </div>
 
           <ul class="project-list">
+
+            <!-- ---------- Featured ---------- -->
+            <li class="project-item active" data-filter-item data-category="machine learning">
+              <a href="https://ivyonearth.xyz/RescueNYC/" target="_blank" rel="noopener">
+                <figure class="project-img project-img--gen gen-rose">
+                  <ion-icon name="medkit-outline"></ion-icon>
+                  <span class="project-badge">Live demo</span>
+                </figure>
+                <h3 class="project-title">RescueNYC · EMS Dispatch Early Warning</h3>
+                <p class="project-category">IBM Z Datathon 2026 · ML lead · 6M+ FDNY records · XGBoost · PR-AUC 0.611
+                  · <span class="inline-link" onclick="event.preventDefault();window.open('https://github.com/ivyyy0601/RescueNYC','_blank')">GitHub ↗</span></p>
+              </a>
+            </li>
 
             <!-- ---------- LLM & Agents ---------- -->
             <li class="project-item active" data-filter-item data-category="llm &amp; agents">
@@ -494,7 +573,7 @@
             </li>
 
             <li class="project-item active" data-filter-item data-category="llm &amp; agents">
-              <a href="http://178.156.166.167/team" target="_blank" rel="noopener">
+              <a href="https://research.ivyonearth.xyz/team" target="_blank" rel="noopener">
                 <figure class="project-img project-img--gen gen-rose">
                   <ion-icon name="people-outline"></ion-icon>
                   <span class="project-badge">Live demo</span>
@@ -526,7 +605,7 @@
             </li>
 
             <li class="project-item active" data-filter-item data-category="quant">
-              <a href="http://178.156.166.167/overall" target="_blank" rel="noopener">
+              <a href="https://research.ivyonearth.xyz/overall" target="_blank" rel="noopener">
                 <figure class="project-img project-img--gen gen-amber">
                   <ion-icon name="stats-chart-outline"></ion-icon>
                   <span class="project-badge">Live demo</span>
@@ -537,7 +616,7 @@
             </li>
 
             <li class="project-item active" data-filter-item data-category="quant">
-              <a href="http://178.156.166.167/detail?symbol=AAPL" target="_blank" rel="noopener">
+              <a href="https://research.ivyonearth.xyz/detail?symbol=AAPL" target="_blank" rel="noopener">
                 <figure class="project-img project-img--gen gen-blue">
                   <ion-icon name="newspaper-outline"></ion-icon>
                   <span class="project-badge">Live demo</span>
@@ -548,7 +627,7 @@
             </li>
 
             <li class="project-item active" data-filter-item data-category="quant">
-              <a href="http://91.98.37.33/dashboard/" target="_blank" rel="noopener">
+              <a href="https://trade.ivyonearth.xyz/dashboard/" target="_blank" rel="noopener">
                 <figure class="project-img project-img--gen gen-green">
                   <ion-icon name="globe-outline"></ion-icon>
                   <span class="project-badge">Live demo</span>
@@ -559,7 +638,7 @@
             </li>
 
             <li class="project-item active" data-filter-item data-category="quant">
-              <a href="http://91.98.37.33/etf/" target="_blank" rel="noopener">
+              <a href="https://trade.ivyonearth.xyz/etf/" target="_blank" rel="noopener">
                 <figure class="project-img project-img--gen gen-teal">
                   <ion-icon name="pie-chart-outline"></ion-icon>
                   <span class="project-badge">Live demo</span>
@@ -570,7 +649,7 @@
             </li>
 
             <li class="project-item active" data-filter-item data-category="quant">
-              <a href="http://91.98.37.33/sentiment/" target="_blank" rel="noopener">
+              <a href="https://trade.ivyonearth.xyz/sentiment/" target="_blank" rel="noopener">
                 <figure class="project-img project-img--gen gen-violet">
                   <ion-icon name="chatbubbles-outline"></ion-icon>
                   <span class="project-badge">Live demo</span>
@@ -679,6 +758,29 @@
                 </figure>
                 <h3 class="project-title">Path Planning · Reinforcement Learning</h3>
                 <p class="project-category">Q-learning · DQN</p>
+              </a>
+            </li>
+
+            <!-- ---------- Side Projects ---------- -->
+            <li class="project-item active" data-filter-item data-category="side projects">
+              <a href="https://ivyonearth.xyz/nyc/" target="_blank" rel="noopener">
+                <figure class="project-img project-img--gen gen-amber">
+                  <ion-icon name="restaurant-outline"></ion-icon>
+                  <span class="project-badge">Live site</span>
+                </figure>
+                <h3 class="project-title">NYC Log · Food Photo Map</h3>
+                <p class="project-category">My map of NYC cafes, desserts and restaurants</p>
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="side projects">
+              <a href="https://ivyonearth.xyz/film/" target="_blank" rel="noopener">
+                <figure class="project-img project-img--gen gen-teal">
+                  <ion-icon name="camera-outline"></ion-icon>
+                  <span class="project-badge">Live site</span>
+                </figure>
+                <h3 class="project-title">Film Log · Color &amp; Frames</h3>
+                <p class="project-category">Film-style grading + frames, batch, in the browser</p>
               </a>
             </li>
 
